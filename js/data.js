@@ -1,12 +1,12 @@
 /**
  * Avya Corporate Services - Data Store
- * Comprehensive Corporate Services, Statutory Liaison, CSR & IT Asset Logistics Data
+ * Comprehensive Corporate Services, Documentation Assistance, CSR & IT Asset Logistics Data
  */
 
 const AVYA_DATA = {
   company: {
     name: "AVYA Corporate Services",
-    tagline: "Comprehensive Business Support, Statutory Liaison, Facilities Coordination & Logistics",
+    tagline: "Comprehensive Business Support, Documentation Assistance, Facilities Coordination & Logistics",
     experience: "25+ Years of Industry Leadership",
     founded: 1999,
     gstin: "29APAPV7401D1ZY",
@@ -20,7 +20,7 @@ const AVYA_DATA = {
 
   stats: [
     { value: "25+ Years", label: "Industry Experience", sub: "Serving corporate leaders since 1999" },
-    { value: "100%", label: "Statutory & SLA Compliance", sub: "Strict legal & regulatory adherence" },
+    { value: "100%", label: "Dedicated Coordination", sub: "Reliable single-window execution" },
     { value: "5,000+", label: "Tasks & Deliveries Completed", sub: "RTO, e-stamps, CSR kits & assets" },
     { value: "Single SPOC", label: "Single Point of Contact", sub: "Consolidated monthly billing" }
   ],
@@ -54,11 +54,11 @@ const AVYA_DATA = {
     {
       id: "rto-services",
       title: "RTO & Fleet Liaison Services",
-      category: "Transport & Statutory Compliance",
-      badge: "Statutory Compliance",
+      category: "Transport & Vehicle Documentation",
+      badge: "RTO & Fleet Assistance",
       icon: "🚗",
       summary: "End-to-end RTO liaison across Bangalore for corporate fleets, leased vehicles, and employee documentation.",
-      description: "Avoid bureaucratic delays and lost employee productivity at Regional Transport Offices. AVYA handles corporate vehicle RC transfers, bank hypothecation cancellations, commercial vehicle fitness certificates (FC), inter-state NOCs, and driving licence services with complete statutory compliance.",
+      description: "Avoid administrative delays and lost employee productivity at Regional Transport Offices. AVYA handles corporate vehicle RC transfers, bank hypothecation cancellations, commercial vehicle fitness certificates (FC), inter-state NOCs, and driving licence services smoothly.",
       highlights: [
         "RC Transfers: Ownership change for corporate leases, buyouts, and company-to-individual transfers",
         "Hypothecation Cancellation: Loan clearance and HP endorsement removal on RC smart cards",
@@ -92,14 +92,14 @@ const AVYA_DATA = {
       badge: "Turnkey CSR Initiatives",
       icon: "🤝",
       summary: "End-to-end CSR project planning, corporate-NGO liaison, and turnkey procurement of essential supply kits.",
-      description: "Ensure your corporate social responsibility initiatives achieve meaningful impact with full audit compliance. AVYA coordinates between corporate CSR committees and vetted NGOs to plan, procure, assemble, and distribute essential kits with verifiable distribution receipts and photographic evidence.",
+      description: "Ensure your corporate social responsibility initiatives achieve meaningful impact with organized documentation. AVYA coordinates between corporate CSR committees and vetted NGOs to plan, procure, assemble, and distribute essential kits with verifiable distribution receipts and photographic evidence.",
       highlights: [
         "Corporate & NGO Liaison: Identifying, planning, and executing verified community CSR projects",
         "Emergency Medical & First-Aid Kits: Bulk assembly for primary health centers and rural clinics",
         "Dry Grocery & Nutrition Ration Kits: High-quality food staples for disaster relief & community aid",
         "Winter Blankets & Clothing Drives: Bulk procurement and on-ground beneficiary distribution",
         "Student School Kits: Backpacks, stationery, notebooks, and educational tools for underprivileged children",
-        "Audit & Statutory Compliance: Signed beneficiary distribution rolls, high-res photos & Section 135 reporting"
+        "Verified Handover Records: Signed beneficiary distribution rolls, high-res photos & project reporting"
       ]
     },
     {
@@ -145,7 +145,7 @@ const AVYA_DATA = {
       tag: "IT & HR Operations"
     },
     {
-      title: "Corporate Fleet RTO Compliance Management",
+      title: "Corporate Fleet RTO Documentation Management",
       desc: "Comprehensive renewal of fitness certificates, hypothecation removals, and inter-state NOCs for corporate transport cabs and staff buses.",
       tag: "Transport & Admin"
     },
@@ -175,7 +175,7 @@ const AVYA_DATA = {
     {
       step: "01",
       title: "Share Your Requirement",
-      desc: "Tell us about your administrative, statutory, logistics, or CSR requirement via phone, WhatsApp, or our online portal."
+      desc: "Tell us about your administrative, documentation, logistics, or CSR requirement via phone, WhatsApp, or our online portal."
     },
     {
       step: "02",
@@ -203,14 +203,14 @@ const AVYA_DATA = {
       location: "Bengaluru"
     },
     {
-      quote: "Handling RTO compliance and fitness certificates for our 35-bus corporate fleet used to take weeks. AVYA’s liaison team completed the inspections and paperwork in record time without a hitch.",
+      quote: "Handling RTO documentation and fitness certificates for our 35-bus corporate fleet used to take weeks. AVYA’s liaison team completed the inspections and paperwork in record time without a hitch.",
       author: "Senior Facilities & Transport Manager",
       role: "Enterprise Transportation Fleet Operator",
       location: "Yelahanka, Bengaluru"
     },
     {
       quote: "From procuring ₹500 e-stamps within hours to drafting commercial vendor agreements with registered notary attestations, AVYA is our go-to legal operations partner.",
-      author: "Corporate Legal Counsel & Compliance Lead",
+      author: "Corporate Legal Counsel",
       role: "FinTech Enterprise",
       location: "Bengaluru"
     }
@@ -235,7 +235,7 @@ const AVYA_DATA = {
     },
     {
       q: "How does AVYA assist with Corporate Social Responsibility (CSR) projects?",
-      a: "We connect corporate CSR committees with verified NGOs, plan initiatives, and handle turnkey bulk procurement and assembly of emergency medical kits, ration kits, winter blankets, clothing, and school kits. We provide signed beneficiary acknowledgments and photographic documentation for Section 135 compliance."
+      a: "We connect corporate CSR committees with verified NGOs, plan initiatives, and handle turnkey bulk procurement and assembly of emergency medical kits, ration kits, winter blankets, clothing, and school kits. We provide signed beneficiary acknowledgments and photographic documentation for your CSR project records."
     },
     {
       q: "How do you ensure the safety of employee laptops and IT equipment during courier transit?",

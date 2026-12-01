@@ -1,6 +1,6 @@
-# AVYA Corporate Services — Enterprise Operations & Compliance Platform
+# AVYA Corporate Services — Enterprise Operations & Business Support Platform
 
-> **Bengaluru's Trusted Corporate Operations, Statutory Liaison, Facilities Coordination & Logistics Partner**  
+> **Bengaluru's Trusted Corporate Operations, Documentation Assistance, Facilities Coordination & Logistics Partner**  
 > Serving leading IT / ITeS Enterprises, Multinational Corporations, Fleet Operators & Institutions.  
 > Primary Coordinates: 131/9, SMIGB, 5th Phase, Yelahanka New Town, Bangalore - 560064  
 > Direct Desk / WhatsApp: `+91 99165 99960` | Email: `support@avyaservices.co.in`
@@ -19,7 +19,7 @@
 3. **Stamp Paper & Notary Services (`stamp-paper-notary.html`)**:
    - Government-authorized Karnataka e-stamp paper procurement (all denominations: ₹20 to ₹1000+), legal agreement drafting (NDAs, MSAs, commercial leases), affidavits, and registered Notary Public attestations with campus delivery.
 4. **CSR Initiatives & Supply Kits (`csr-services.html`)**:
-   - Corporate-to-NGO initiative planning, turnkey wholesale procurement, assembly, and verified distribution of medical kits, grocery ration kits, winter blankets, clothing, and student school packs with photo-audit proof for Section 135 compliance.
+   - Corporate-to-NGO initiative planning, turnkey wholesale procurement, assembly, and verified distribution of medical kits, grocery ration kits, winter blankets, clothing, and student school packs with photo-verified handover documentation.
 5. **Corporate Passport Services (`passport-services.html`)**:
    - Dedicated employee travel mobility desk: application pre-scrutiny, Tatkal expedited filings, Police Clearance Certificates (PCC) for onsite deputation, and PSK appointment slot coordination.
 6. **Courier Services & IT Asset Movement (`courier-asset-movement.html`)**:

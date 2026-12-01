@@ -15,7 +15,7 @@ const AVYA_CONFIG = {
     name: "AVYA Corporate Services",
     shortName: "AVYA",
     legalName: "AVYA Corporate Services",
-    tagline: "Comprehensive Business Support, Statutory Liaison, Facilities Coordination & Logistics",
+    tagline: "Comprehensive Business Support, Documentation Assistance, Facilities Coordination & Logistics",
     subTagline: "Over 25 Years of Operational & Administrative Excellence in Bengaluru",
     experienceYears: "25+",
     foundedYear: "1999",
@@ -103,7 +103,7 @@ const AVYA_CONFIG = {
       id: "rto-services",
       title: "RTO & Fleet Liaison Services",
       pageUrl: "rto-services.html",
-      badge: "Statutory Compliance",
+      badge: "RTO & Fleet Assistance",
       shortDesc: "RC transfers, hypothecation cancellation, commercial vehicle fitness certificates, inter-state NOCs, and driving licence assistance across Bangalore RTOs.",
       icon: "assets/icons/icon-rto-services.svg",
       heroImage: "assets/images/hero-rto-services.svg"

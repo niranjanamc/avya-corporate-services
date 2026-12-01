@@ -52,7 +52,7 @@
   const steps = [
     {
       key: 'name_company',
-      prompt: "Welcome to <strong>AVYA Corporate Services</strong>! I am your AI Operations Concierge.<br><br>Backed by <strong>25+ years of operational experience</strong>, we help organizations streamline administrative, statutory, and logistical requirements through a single point of contact.<br><br>May I know your <strong>Name</strong> and the <strong>Company / Institution</strong> you represent?",
+      prompt: "Welcome to <strong>AVYA Corporate Services</strong>! I am your AI Operations Concierge.<br><br>Backed by <strong>25+ years of operational experience</strong>, we help organizations streamline administrative, documentation, and logistical requirements through a single point of contact.<br><br>May I know your <strong>Name</strong> and the <strong>Company / Institution</strong> you represent?",
       placeholder: "e.g., Ramesh Kumar from TechCorp Solutions",
       chips: ["RTO & Fleet Liaison 🚗", "Stamp Paper & Notary ⚖️", "IT Asset & Courier Movement 💻", "CSR Supply Kits 🤝", "Business Support / Florists 🏢", "Passport Services 🛂"]
     },
@@ -452,7 +452,7 @@
         break;
 
       default:
-        appendBotMessage(`I have captured all your specifications. Our operations desk has received your inquiry for <strong>${leadState.data.service || 'Corporate Services'}</strong> and is routing it to <strong>${PRIMARY_EMAIL}</strong> and <strong>${MANAGEMENT_EMAIL}</strong>.<br><br>Feel free to ask any additional questions regarding our single SPOC billing, statutory RTO timelines, or e-stamp procurement!`);
+        appendBotMessage(`I have captured all your specifications. Our operations desk has received your inquiry for <strong>${leadState.data.service || 'Corporate Services'}</strong> and is routing it to <strong>${PRIMARY_EMAIL}</strong> and <strong>${MANAGEMENT_EMAIL}</strong>.<br><br>Feel free to ask any additional questions regarding our single SPOC billing, RTO documentation timelines, or e-stamp procurement!`);
         break;
     }
   }
